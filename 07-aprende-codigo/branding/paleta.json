@@ -1,0 +1,25 @@
+{
+  "origen": "https://bilsopsolutions.com (variables CSS del sitio, 2026-10-10) y logo.jpeg del mismo sitio",
+  "sitio": {
+    "violeta_primario": "#7B61FF",
+    "rosa_secundario": "#FF6FB1",
+    "celeste_acento": "#0EA5E9",
+    "oscuro": "#0F172A",
+    "claro": "#F0F9FF",
+    "degradado": "linear-gradient(135deg, #7B61FF 0%, #FF6FB1 50%, #0EA5E9 100%)"
+  },
+  "logo": {
+    "azul": "#0868D8",
+    "magenta": "#B808C8",
+    "gris_hexagono": "#989898"
+  },
+  "propuesta_para_documentos": {
+    "texto": "#0F172A",
+    "titulos": "#5B3FD9",
+    "relleno_cabecera_tabla": "#0F172A",
+    "linea_y_detalles": "#7B61FF",
+    "aviso_fondo": "#F0F9FF",
+    "aviso_borde": "#7B61FF"
+  },
+  "tipografia": {"familia": "Inter", "origen": "Google Fonts (licencia SIL OFL 1.1, libre)", "archivos": "fuentes/Inter-400.ttf, 500, 600, 700"}
+}

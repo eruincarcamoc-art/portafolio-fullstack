@@ -1,0 +1,74 @@
+{
+ "1.1": {
+  "ej": "Título: Hola, web\nEncabezados: 1 (h1: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Ficha secreta\nEncabezados: 1 (h1: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "1.2": {
+  "ej": "Título: Blog de cocina\nEncabezados: 2 (h1: 1, h2: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Cómo estudiar mejor\nEncabezados: 3 (h1: 1, h2: 2)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "1.3": {
+  "ej": "Título: Portafolio\nEncabezados: 2 (h1: 1, h2: 1)\nEnlaces: 2\nImágenes: 1\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Álbum de viaje\nEncabezados: 2 (h1: 1, h2: 1)\nEnlaces: 3\nImágenes: 1\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "2.1": {
+  "ej": "Título: Menú\nEncabezados: 1 (h1: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Mi semana\nEncabezados: 1 (h1: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "2.2": {
+  "ej": "Título: Suscripción\nEncabezados: 1 (h1: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Inscripción\nEncabezados: 1 (h1: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "3.1": {
+  "ej": "Título: Sitio semántico\nEncabezados: 2 (h1: 1, h2: 1)\nEnlaces: 3\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Club de lectura\nEncabezados: 4 (h1: 1, h2: 3)\nEnlaces: 4\nImágenes: 0\nReglas CSS: 0\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "3.2": {
+  "ej": "Título: Selectores\nEncabezados: 1 (h1: 1)\nEnlaces: 2\nImágenes: 0\nReglas CSS: 5\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Selectores\nEncabezados: 1 (h1: 1)\nEnlaces: 2\nImágenes: 0\nReglas CSS: 8\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "4.1": {
+  "ej": "Título: Tipografía\nEncabezados: 1 (h1: 1)\nEnlaces: 1\nImágenes: 0\nReglas CSS: 3\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Bienvenida\nEncabezados: 2 (h1: 1, h2: 1)\nEnlaces: 1\nImágenes: 0\nReglas CSS: 6\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "4.2": {
+  "ej": "Título: Modelo de caja\nEncabezados: 1 (h2: 1)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 1\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Mis tarjetas\nEncabezados: 2 (h2: 2)\nEnlaces: 0\nImágenes: 0\nReglas CSS: 3\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "5.1": {
+  "ej": "Título: Posicionamiento\nEncabezados: 0\nEnlaces: 0\nImágenes: 0\nReglas CSS: 5\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Mi tienda\nEncabezados: 0\nEnlaces: 1\nImágenes: 0\nReglas CSS: 7\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "5.2": {
+  "ej": "Título: Flexbox\nEncabezados: 0\nEnlaces: 3\nImágenes: 0\nReglas CSS: 2\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Flexbox\nEncabezados: 0\nEnlaces: 3\nImágenes: 0\nReglas CSS: 5\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "6.1": {
+  "ej": "Título: Grid\nEncabezados: 0\nEnlaces: 0\nImágenes: 0\nReglas CSS: 3\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Galería\nEncabezados: 0\nEnlaces: 0\nImágenes: 0\nReglas CSS: 4\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "6.2": {
+  "ej": "Título: Responsive\nEncabezados: 0\nEnlaces: 0\nImágenes: 1\nReglas CSS: 4\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Mi página responsive\nEncabezados: 0\nEnlaces: 0\nImágenes: 1\nReglas CSS: 5\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "7.1": {
+  "ej": "Título: Variables\nEncabezados: 1 (h1: 1)\nEnlaces: 1\nImágenes: 0\nReglas CSS: 3\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Mi marca\nEncabezados: 1 (h1: 1)\nEnlaces: 1\nImágenes: 0\nReglas CSS: 5\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ },
+ "7.2": {
+  "ej": "Título: Transiciones\nEncabezados: 0\nEnlaces: 1\nImágenes: 0\nReglas CSS: 3\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Animaciones\nEncabezados: 0\nEnlaces: 1\nImágenes: 0\nReglas CSS: 7\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "8.1": {
+  "ej": "Título: Buenas prácticas\nEncabezados: 1 (h2: 1)\nEnlaces: 1\nImágenes: 0\nReglas CSS: 7\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Tarjetas BEM\nEncabezados: 2 (h2: 2)\nEnlaces: 2\nImágenes: 0\nReglas CSS: 8\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "8.2": {
+  "ej": "Título: Navegación\nEncabezados: 0\nEnlaces: 3\nImágenes: 0\nReglas CSS: 5\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n",
+  "sol": "Título: Panadería Sol\nEncabezados: 0\nEnlaces: 3\nImágenes: 0\nReglas CSS: 7\nAvisos de accesibilidad: 1\n  - Lo normal es un solo <h1> por página (hay 0).\n"
+ },
+ "8.3": {
+  "ej": "Título: Landing\nEncabezados: 5 (h1: 1, h2: 4)\nEnlaces: 3\nImágenes: 0\nReglas CSS: 9\nAvisos de accesibilidad: ninguno, ¡bien!\n",
+  "sol": "Título: Cocina fácil\nEncabezados: 6 (h1: 1, h2: 2, h3: 3)\nEnlaces: 3\nImágenes: 0\nReglas CSS: 10\nAvisos de accesibilidad: ninguno, ¡bien!\n"
+ }
+}

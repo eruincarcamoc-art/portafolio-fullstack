@@ -1,0 +1,74 @@
+{
+ "1.1": {
+  "ej": "¡Hola, mundo!\nEstoy aprendiendo C#.\n5\n2 + 3 = 5\n¿Cómo te llamas? Mucho gusto, Ana - 3 letras\n",
+  "sol": "Hola, Ana\nMeta: construir un juego\nAna -> construir un juego\nLetras en tu nombre: 3\n"
+ },
+ "1.2": {
+  "ej": "Ana tiene 25 años y mide 1.75 m\nEl próximo año tendrá 26 y vive en Quito\n7 / 2 = 3\n7 / 2.0 = 3.5\n7 % 2 = 1\nTrue 2000\nAltura con dos decimales: 1.75\nString Int32 Double\n",
+  "sol": "Subtotal: 60.00\nIVA: 9.00\nTotal: 69.00\nCada unidad cuesta: 23.00\n"
+ },
+ "1.3": {
+  "ej": "¿Cómo te llamas? ¿Cuántos años tienes? Hola, Ana. El próximo año tendrás 26.\n\"abc\" no es un número, y no explotó.\n",
+  "sol": "100.00 °C = 212.00 °F = 373.15 K\n"
+ },
+ "2.1": {
+  "ej": "Aprobado\nmiércoles\nLleva paraguas\n7 es impar\n",
+  "sol": "Febrero de 1900: 28 días\nFebrero de 2000: 29 días\nFebrero de 2024: 29 días\n"
+ },
+ "2.2": {
+  "ej": "Vuelta 1\nVuelta 2\nVuelta 3\nCuenta regresiva: 3\nCuenta regresiva: 2\nCuenta regresiva: 1\nSuma de pares: 70\n",
+  "sol": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\nFizz: 4, Buzz: 2, FizzBuzz: 1\n"
+ },
+ "3.1": {
+  "ej": "Primera nota: 7\nCantidad: 4\nLista: Ana, Rosa (2)\n¿Está Rosa? True\nPromedio: 8\n",
+  "sol": "Mínimo: 2\nMáximo: 12\nPromedio: 6.5\nSobre el promedio: 4\nMediana: 6\n"
+ },
+ "3.2": {
+  "ej": "42\nHola, Ana\nBuenas, Luis\n10\nRango: 2-9\n",
+  "sol": "True\n120\nHola, Ana\nBuenas, Luis\n2 x 2 x 2 x 3 x 3 x 5\n"
+ },
+ "4.1": {
+  "ej": "[Aprendo C# desde cero] mide 21\nAPRENDO C# DESDE CERO\nAprendo C# desde mil\nAprendo\nTrue\n4 palabras; la última: cero\nAprendo-C#-desde-cero\nPrecio: 1234.50 | Miles: 1,234,567\n1 2 3\n",
+  "sol": "True\n4\nHola Mundo\na3b1c2\n"
+ },
+ "4.2": {
+  "ej": "Edad de Ana: 26\nTotal: 3\nPedro no está\nAna -> 26\nLuis -> 31\nRosa -> 28\nÚnicos: 3 | ¿hay un 2? True\n",
+  "sol": "hola: 2\nmundo: 1\n3, 1, 2\nsol\n3, 4\n"
+ },
+ "5.1": {
+  "ej": "clics: 2\nvisitas: 11 | Contador(visitas=11)\n",
+  "sol": "Ana: 150\nRetiro de 500: False\nTransferencia de 30: True\nSaldos: 120 y 30\ndepósito 50, retiro 30\n"
+ },
+ "5.2": {
+  "ej": "Soy Rex y digo guau\nSoy Misi y digo miau (y me estiro)\n¡GUAU!\n",
+  "sol": "Círculo: área 3.14\nCuadrado: área 4.00\nTriángulo: área 6.00\nTotal: 13.14\nMayor: Triángulo\n"
+ },
+ "6.1": {
+  "ej": "5\nError controlado: No se puede dividir entre cero\nfinally siempre se ejecuta\nIndexOutOfRangeException\n",
+  "sol": "Edad: 25\n\"abc\" -> Edad inválida\n\"200\" -> Edad fuera de rango\nEdadSegura(\"xyz\") = null\nPromedio: 30\n"
+ },
+ "6.2": {
+  "ej": "Pares: 2, 8, 4, 6\nCuadrados: 25, 4, 64, 1, 81, 16, 36\nOrdenados: 1, 2, 4, 5, 6, 8, 9\nSuma: 35 | Máximo: 9 | Promedio: 5\n¿Alguno mayor a 8? True\n3 letras: sol, mar, paz\n4 letras: luna\n5 letras: cielo\n",
+  "sol": "4, 16\nCIELO, LUNA\n3 letras: 2\n4 letras: 1\ns: sal, sol\nm: mar, mono\n"
+ },
+ "7.1": {
+  "ej": "Producto { Nombre = Mouse, Precio = 25 }\n¿Iguales por valor? True\n20 (original: 25)\nMedio: vigilar\n-1\nsin apodo\n",
+  "sol": "Producto { Nombre = Mouse, Precio = 90 }\nSin producto\nBajo\nProducto { Nombre = Mouse, Precio = 100 }\n"
+ },
+ "7.2": {
+  "ej": "Inicio\nHola, Ana\nResultados: 2, 4, 6\nAtrapado: la tarea falló\n",
+  "sol": "Ana\ndesconocido\nLuis, desconocido, Ana\n"
+ },
+ "8.1": {
+  "ej": "21\nHOLA!\n10, 20, 30\n1, 2\n9 pera\ntesoro Caja<String>\n",
+  "sol": "b a 1\n1, 3, 5\n2\n3, 4\ncielo\n"
+ },
+ "8.2": {
+  "ej": "200 -> ¡Hola desde el servidor!\n200 -> Leche\n404 -> No existe\n201 -> Libro\n400 -> Falta el nombre\n404 -> Ruta desconocida\n",
+  "sol": "Respuesta { Status = 200, Cuerpo = Producto { Id = 2, Nombre = Mouse, Precio = 12 } }\nRespuesta { Status = 201, Cuerpo = Producto { Id = 3, Nombre = Monitor, Precio = 150 } }\n200\n404\n"
+ },
+ "8.3": {
+  "ej": "[x] Estudiar C#\n[ ] Hacer ejercicio\nPendientes: 1\n",
+  "sol": "1. [x] Comprar pan\n2. [ ] Estudiar C#\nPendientes: 1\n¡Hasta pronto!\n"
+ }
+}

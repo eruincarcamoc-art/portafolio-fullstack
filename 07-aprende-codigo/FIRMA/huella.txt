@@ -1,0 +1,3 @@
+Aprende código by Bilsop. © 2026 Bilsop Solutions. Todos los derechos reservados.
+Huella raíz (SHA-256 de manifiesto.sha256): 77fc780ce389ee52084bb18ce9052b99c13132743a88904710a24d9c60316e1b
+Archivos: 218

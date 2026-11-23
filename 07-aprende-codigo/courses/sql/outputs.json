@@ -1,0 +1,74 @@
+{
+ "1.1": {
+  "ej": "id | nombre | ciudad | edad\n---+--------+--------+-----\n 1 | Ana    | Lima   |   28\n 2 | Bruno  | Quito  |   35\n 3 | Carla  | Lima   |   22\n 4 | Diego  | Bogotá |   41\n 5 | Elena  | Quito  |   30\n 6 | Fabio  | Lima   |   19\n 7 | Gina   | Bogotá | NULL\n 8 | Hugo   | NULL   |   52\n(8 filas)\n\nnombre      | precio_unitario\n------------+----------------\nTeclado     |            25.0\nRatón       |            12.5\nMonitor     |           180.0\nLaptop      |           750.0\nAuriculares |            45.0\nParlante    |            60.0\nCable HDMI  |             6.0\nWebcam      |            38.5\nMochila     |            29.9\nTablet      |           320.0\n(10 filas)\n",
+  "sol": "cliente | ciudad | proxima_edad\n--------+--------+-------------\nAna     | Lima   |           29\nBruno   | Quito  |           36\nCarla   | Lima   |           23\nDiego   | Bogotá |           42\nElena   | Quito  |           31\nFabio   | Lima   |           20\nGina    | Bogotá |         NULL\nHugo    | NULL   |           53\n(8 filas)\n"
+ },
+ "1.2": {
+  "ej": "nombre      | precio\n------------+-------\nAuriculares |   45.0\nParlante    |   60.0\n(2 filas)\n\nnombre | stock\n-------+------\nRatón  |     0\nLaptop |     5\nTablet |     0\n(3 filas)\n",
+  "sol": "nombre     | precio\n-----------+-------\nTeclado    |   25.0\nCable HDMI |    6.0\nMochila    |   29.9\n(3 filas)\n"
+ },
+ "1.3": {
+  "ej": "nombre | ciudad\n-------+-------\nAna    | Lima\nCarla  | Lima\nDiego  | Bogotá\nFabio  | Lima\nGina   | Bogotá\n(5 filas)\n\nnombre | edad\n-------+-----\nAna    |   28\nCarla  |   22\nElena  |   30\n(3 filas)\n\nnombre\n------\nElena\n(1 fila)\n\nnombre\n------\nGina\n(1 fila)\n",
+  "sol": "nombre\n------\nAna\nBruno\nElena\n(3 filas)\n\nnombre\n------\nGina\nHugo\n(2 filas)\n\nnombre\n------\nAna\nCarla\nElena\nGina\n(4 filas)\n"
+ },
+ "2.1": {
+  "ej": "nombre      | precio\n------------+-------\nLaptop      |  750.0\nTablet      |  320.0\nMonitor     |  180.0\nParlante    |   60.0\nAuriculares |   45.0\nWebcam      |   38.5\nMochila     |   29.9\nTeclado     |   25.0\nRatón       |   12.5\nCable HDMI  |    6.0\n(10 filas)\n\nnombre     | precio\n-----------+-------\nCable HDMI |    6.0\nRatón      |   12.5\n(2 filas)\n",
+  "sol": "nombre  | precio\n--------+-------\nLaptop  |  750.0\nTablet  |  320.0\nMonitor |  180.0\n(3 filas)\n\nnombre | ciudad\n-------+-------\nHugo   | NULL\nGina   | Bogotá\nDiego  | Bogotá\nFabio  | Lima\n(4 filas)\n"
+ },
+ "2.2": {
+  "ej": "filas | con_edad\n------+---------\n    8 |        7\n(1 fila)\n\nMIN(precio) | MAX(precio) | ROUND(AVG(precio), 2)\n------------+-------------+----------------------\n        6.0 |       750.0 |                146.69\n(1 fila)\n\nfrase\n-------------------\nBruno vive en Quito\n(1 fila)\n",
+  "sol": "COUNT(*) | SUM(stock) | ROUND(AVG(precio), 2) | MIN(precio) | MAX(precio)\n---------+------------+-----------------------+-------------+------------\n      10 |        235 |                146.69 |         6.0 |       750.0\n(1 fila)\n\nUPPER(nombre) | LENGTH(nombre)\n--------------+---------------\nDIEGO         |              5\n(1 fila)\n"
+ },
+ "3.1": {
+  "ej": "categoria    | productos | el_mas_caro\n-------------+-----------+------------\nAccesorios   |         2 |        29.9\nAudio        |         2 |        60.0\nComputadoras |         2 |       750.0\nPantallas    |         1 |       180.0\nPeriféricos  |         3 |        38.5\n(5 filas)\n\nciudad\n------\nNULL\nBogotá\nLima\nQuito\n(4 filas)\n",
+  "sol": "categoria    | n | promedio\n-------------+---+---------\nAccesorios   | 2 |    17.95\nAudio        | 2 |     52.5\nComputadoras | 2 |    535.0\nPantallas    | 1 |    180.0\nPeriféricos  | 3 |    25.33\n(5 filas)\n\nestado    | pedidos\n----------+--------\ncancelado |       1\nentregado |       5\nenviado   |       2\npendiente |       2\n(4 filas)\n"
+ },
+ "3.2": {
+  "ej": "estudiante_id | cuantas\n--------------+--------\n            1 |       3\n            2 |       3\n            3 |       3\n            4 |       3\n            5 |       3\n(5 filas)\n",
+  "sol": "estudiante_id | promedio\n--------------+---------\n            1 |     8.17\n            3 |      9.0\n            5 |      8.5\n(3 filas)\n\nmateria_id | aprobadas\n-----------+----------\n         1 |         5\n         2 |         5\n(2 filas)\n"
+ },
+ "4.1": {
+  "ej": "id | nombre | estado\n---+--------+----------\n 7 | Bruno  | pendiente\n 9 | Ana    | pendiente\n(2 filas)\n",
+  "sol": "id | nombre | estado\n---+--------+----------\n 1 | Ana    | entregado\n 2 | Ana    | entregado\n 3 | Bruno  | enviado\n 4 | Carla  | entregado\n 5 | Diego  | cancelado\n 6 | Elena  | entregado\n 7 | Bruno  | pendiente\n 8 | Diego  | enviado\n 9 | Ana    | pendiente\n10 | Elena  | entregado\n(10 filas)\n\nnombre | cantidad | subtotal\n-------+----------+---------\nLaptop |        1 |    750.0\nWebcam |        1 |     38.5\n(2 filas)\n"
+ },
+ "4.2": {
+  "ej": "nombre | pedido\n-------+-------\nAna    |      1\nAna    |      2\nAna    |      9\nFabio  |   NULL\n(4 filas)\n",
+  "sol": "nombre | pedidos\n-------+--------\nAna    |       3\nBruno  |       2\nCarla  |       1\nDiego  |       2\nElena  |       2\nFabio  |       0\nGina   |       0\nHugo   |       0\n(8 filas)\n\nnombre\n------\nFabio\nGina\nHugo\n(3 filas)\n"
+ },
+ "5.1": {
+  "ej": "nombre  | precio\n--------+-------\nLaptop  |  750.0\nTablet  |  320.0\nMonitor |  180.0\n(3 filas)\n",
+  "sol": "nombre     | precio\n-----------+-------\nCable HDMI |    6.0\nMochila    |   29.9\nRatón      |   12.5\nTeclado    |   25.0\n(4 filas)\n\nnombre\n------\nAna\nBruno\n(2 filas)\n"
+ },
+ "5.2": {
+  "ej": "nombre      | gama\n------------+----------\nAuriculares | accesible\nCable HDMI  | accesible\nLaptop      | caro\nMochila     | accesible\nMonitor     | caro\nParlante    | accesible\nRatón       | accesible\nTablet      | caro\nTeclado     | accesible\nWebcam      | accesible\n(10 filas)\n",
+  "sol": "nombre      | disponibilidad\n------------+---------------\nAuriculares | disponible\nCable HDMI  | disponible\nLaptop      | poco\nMochila     | disponible\nMonitor     | poco\nParlante    | disponible\nRatón       | agotado\nTablet      | agotado\nTeclado     | disponible\nWebcam      | disponible\n(10 filas)\n\nentregados | pendientes\n-----------+-----------\n         5 |          2\n(1 fila)\n"
+ },
+ "6.1": {
+  "ej": "1 fila(s) afectada(s)\n\n1 fila(s) afectada(s)\n\nid | nombre      | precio\n---+-------------+-------\n11 | Alfombrilla |    9.5\n(1 fila)\n\n1 fila(s) afectada(s)\n",
+  "sol": "1 fila(s) afectada(s)\n\n1 fila(s) afectada(s)\n\n1 fila(s) afectada(s)\n"
+ },
+ "6.2": {
+  "ej": "Listo (CREATE).\n\n1 fila(s) afectada(s)\n\n1 fila(s) afectada(s)\n\nid | nombre | prioridad\n---+--------+----------\n 1 | oferta |         1\n 2 | nuevo  |         3\n(2 filas)\n",
+  "sol": "Listo (CREATE).\n"
+ },
+ "7.1": {
+  "ej": "Listo (CREATE).\n\nid | parent | notused | detail\n---+--------+---------+------------------------------------------------------------\n 3 |      0 |      62 | SEARCH detalle USING INDEX idx_detalle_pedido (pedido_id=?)\n(1 fila)\n",
+  "sol": "Listo (CREATE).\n\nListo (CREATE).\n\nListo (CREATE).\n"
+ },
+ "7.2": {
+  "ej": "Listo (BEGIN).\n\n1 fila(s) afectada(s)\n\nid | stock\n---+------\n 1 |    39\n(1 fila)\n\nListo (ROLLBACK).\n\nid | stock\n---+------\n 1 |    40\n(1 fila)\n",
+  "sol": "Listo (BEGIN).\n\n1 fila(s) afectada(s)\n\n1 fila(s) afectada(s)\n\nListo (COMMIT).\n\nListo (BEGIN).\n\n1 fila(s) afectada(s)\n\nListo (ROLLBACK).\n"
+ },
+ "8.1": {
+  "ej": "Listo (CREATE).\n\nnombre     | precio\n-----------+-------\nCable HDMI |    6.0\nRatón      |   12.5\n(2 filas)\n\ncategoria\n-----------\nPeriféricos\n(1 fila)\n",
+  "sol": "Listo (CREATE).\n\ncliente | gastado\n--------+--------\nBruno   |   838.5\nDiego   |   590.0\nElena   |   374.9\n(3 filas)\n"
+ },
+ "8.2": {
+  "ej": "id | nombre\n---+--------\n 1 | Teclado\n 2 | Ratón\n 3 | Monitor\n 4 | Laptop\n(4 filas)\n\ntotal\n-----\n    2\n(1 fila)\n",
+  "sol": "id | nombre\n---+------------\n 4 | Laptop\n 5 | Auriculares\n 6 | Parlante\n(3 filas)\n\nnombre     | precio\n-----------+-------\nCable HDMI |    6.0\nTeclado    |   25.0\nMochila    |   29.9\n(3 filas)\n\npaginas\n-------\n      4\n(1 fila)\n"
+ },
+ "8.3": {
+  "ej": "Listo (CREATE).\n\n2 fila(s) afectada(s)\n\nid | nombre\n---+-------\n 1 | Perú\n 2 | Chile\n(2 filas)\n",
+  "sol": "Listo (CREATE).\n\nListo (CREATE).\n\nListo (CREATE).\n\n2 fila(s) afectada(s)\n\n4 fila(s) afectada(s)\n\n5 fila(s) afectada(s)\n\nnombre    | ingresos\n----------+---------\nAna Ríos  |    122.0\nLuis Mora |     66.0\n(2 filas)\n"
+ }
+}

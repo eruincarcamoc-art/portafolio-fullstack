@@ -1,0 +1,19 @@
+# -*- coding: utf-8 -*-
+"""Pruebas automáticas de cada misión de JavaScript.
+
+Cada entrada de TESTS[id] puede tener:
+  stdout   : casos {stdin, asserts:[(etiqueta, tipo, argumento)]} que ejecutan el programa con esa entrada.
+             tipos: regex | lines | min_lines | digit_lines
+  harness  : lista de comprobaciones (etiqueta, expresión JS, valor esperado en JS) o textos con una instrucción de
+             preparación (por ejemplo "var c = new Clase();"). Se evalúan tras cargar el código del estudiante.
+             Si la expresión devuelve una promesa, se espera su resultado.
+  requires : lo que debe definir el código; se muestra si falta.
+  strict   : si es True, las "revisiones de estructura" también bloquean la aprobación.
+"""
+
+
+def error_de(llamada):
+    """Expresión JS que devuelve el mensaje del error lanzado por `llamada`, o "no lanzó error"."""
+    return '(() => { try { %s; return "no lanzó error"; } catch (e) { return e.message; } })()' % llamada
+
+

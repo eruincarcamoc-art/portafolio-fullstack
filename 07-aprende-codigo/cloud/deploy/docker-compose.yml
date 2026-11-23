@@ -1,0 +1,113 @@
+# Pila completa: caddy (HTTPS + estáticos) + api + runner + postgres + backup a S3.
+# Contexto de build = raíz del repo (../..), porque api y runner copian runner.py, engines/, courses/.
+name: aprende
+
+services:
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMINIO: ${DOMINIO:?define DOMINIO en .env}
+      EMAIL_ACME: ${EMAIL_ACME:-admin@localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ../../public:/srv/public:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+    mem_limit: 128m
+
+  api:
+    build:
+      context: ../..
+      dockerfile: cloud/api/Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      # SQLAlchemy + psycopg 3 (la API aplica migraciones al arrancar: entrypoint.sh)
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-aprende}:${POSTGRES_PASSWORD:?define POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-aprende}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    expose:
+      - "8000"
+    mem_limit: 384m
+
+  runner:
+    build:
+      context: ../..
+      dockerfile: cloud/runner/Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-aprende}:${POSTGRES_PASSWORD:?define POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-aprende}
+      RUNNER_WORKERS: ${RUNNER_WORKERS:-2}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    # nsjail necesita crear namespaces dentro del contenedor.
+    cap_add:
+      - SYS_ADMIN
+    security_opt:
+      - seccomp=unconfined
+      - apparmor=unconfined
+    mem_limit: ${RUNNER_MEM:-1g}
+    memswap_limit: ${RUNNER_MEM:-1g}
+    pids_limit: 512
+
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-aprende}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?define POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-aprende}
+    volumes:
+      # En la nube PGDATA_DIR=/data/postgres (disco EBS aparte); sin definir, volumen Docker normal.
+      - ${PGDATA_DIR:-pgdata}:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    command: ["postgres", "-c", "shared_buffers=128MB", "-c", "max_connections=50"]
+    mem_limit: 384m
+
+  # Copia diaria (03:00 UTC) pg_dump | gzip -> S3. Usa el rol IAM de la instancia (sin claves).
+  # La retención de 14 días la aplica el lifecycle del bucket (terraform).
+  backup:
+    image: alpine:3.20
+    restart: unless-stopped
+    environment:
+      PGHOST: postgres
+      PGUSER: ${POSTGRES_USER:-aprende}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      PGDATABASE: ${POSTGRES_DB:-aprende}
+      BACKUP_BUCKET: ${BACKUP_BUCKET:-}
+      AWS_DEFAULT_REGION: ${AWS_REGION:-us-east-1}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        apk add --no-cache postgresql16-client aws-cli >/dev/null
+        while true; do
+          now=$$(date +%s); next=$$(date -d "03:00" +%s 2>/dev/null || echo 0)
+          [ "$$next" -le "$$now" ] && next=$$((next + 86400))
+          sleep $$((next - now))
+          f="aprende-$$(date -u +%Y%m%d-%H%M%S).sql.gz"
+          if [ -z "$$BACKUP_BUCKET" ]; then echo "BACKUP_BUCKET vacio: sin copia"; continue; fi
+          pg_dump | gzip | aws s3 cp - "s3://$$BACKUP_BUCKET/$$f" && echo "copia $$f ok" || echo "copia FALLO"
+        done
+    mem_limit: 128m
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:

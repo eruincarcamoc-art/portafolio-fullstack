@@ -1,0 +1,29 @@
+# Secretos y datos de usuarios: nunca al repositorio público
+.env
+*.env
+!.env.example
+data/
+*.db
+*.pem
+*.key
+
+# Infraestructura local (estado de Terraform con datos de la cuenta y binarios pesados)
+cloud/deploy/terraform/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Generados
+build/
+dist/
+installer/Output/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/settings.local.json

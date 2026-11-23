@@ -1,0 +1,74 @@
+{
+ "1.1": {
+  "ej": "¡Hola, mundo!\nEstoy aprendiendo Go.\n2 + 3 = 5\nEl doble de 21 es 42\n",
+  "sol": "Ana tiene 25 años\nLuis tiene 31 años\nMei tiene 19 años\n"
+ },
+ "1.2": {
+  "ej": "Ana tiene 25 años y mide 1.75 m\nEl próximo año tendrá 26\nstring int float64 bool\nmascota=\"\" pi=3.14159\n7 / 2 = 3\n7.0 / 2 = 3.5\n7 mod 2 = 1\nfloat64(a) / 2 = 3.5\n",
+  "sol": "Subtotal: 50\nIVA: 7.5\nTotal: 57.5\n"
+ },
+ "1.3": {
+  "ej": "¿Cómo te llamas? ¡Hola, Ana! Tu nombre tiene 3 letras.\n",
+  "sol": "Temperatura en °C: 100.0 °C = 212.0 °F\n"
+ },
+ "2.1": {
+  "ej": "95 → Excelente\n72 → Aprobado\n40 → A estudiar\nDía laboral\n",
+  "sol": "1900 false\n2000 true\n2024 true\nFebrero 2024: 29\nFebrero 2023: 28\n"
+ },
+ "2.2": {
+  "ej": "vuelta 1\nvuelta 2\nvuelta 3\nprimera potencia de 2 mayor que 100: 128\n0 G\n1 o\n2 !\n",
+  "sol": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\nFizz: 4, Buzz: 2, FizzBuzz: 1\n"
+ },
+ "3.1": {
+  "ej": "[manzana pera uva] 3\n[pera uva] manzana\n[1 4 9 16 25]\n",
+  "sol": "Mínimo: 2\nMáximo: 12\nPromedio: 6.50\nPor encima del promedio: 3\n"
+ },
+ "3.2": {
+  "ej": "Ana tiene 25\n¿Existe Zoe? false\nmap[Ana:25 Eva:22] 2\n",
+  "sol": "map[es:2 genial:1 go:2 rápido:1 y:1]\n"
+ },
+ "4.1": {
+  "ej": "10 / 4 = 2.5\nError: no se puede dividir entre cero\n",
+  "sol": "2.5 <nil>\n0 división entre cero\n7 <nil>\n0 n no puede ser negativo: -4\n"
+ },
+ "4.2": {
+  "ej": "8 7\nCANCIÓN true\n[a b c] a-b-c\n124 <nil>\nstrconv.Atoi: parsing \"abc\": invalid syntax\n",
+  "sol": "6 <nil>\n0 strconv.Atoi: parsing \"x\": invalid syntax\nnóicnac\n"
+ },
+ "5.1": {
+  "ej": "Hola, soy Ana y tengo 25 años\n{Nombre:Ana Edad:25}\n",
+  "sol": "12 14 false\n25 20 true\n"
+ },
+ "5.2": {
+  "ej": "5\n10\n2\n",
+  "sol": "false true 120\n8\n"
+ },
+ "6.1": {
+  "ej": "main.Circulo con área 3.14\nmain.Cuadrado con área 4.00\n",
+  "sol": "7.14\n"
+ },
+ "6.2": {
+  "ej": "pedir 9 unidades: no hay stock\ntrue\ntrue\n",
+  "sol": "70 <nil>\nretirar 500 de 100: saldo insuficiente true\n"
+ },
+ "7.1": {
+  "ej": "[0 1 4 9]\nmensaje desde otra goroutine\n",
+  "sol": "[6 9 0]\n[1 4 9 16 25]\n"
+ },
+ "7.2": {
+  "ej": "{\"nombre\":\"Ana\",\"edad\":25}\n{Luis 30} <nil>\ntrue\n",
+  "sol": "{\"nombre\":\"Té\",\"precio\":2.5,\"stock\":10}\n{Té 2.5 10} <nil>\n"
+ },
+ "8.1": {
+  "ej": "200 {\"mensaje\":\"pong\"}\n405 {\"error\":\"método no permitido\"}\n404 {\"error\":\"no encontrado\"}\n",
+  "sol": "200 {\"mensaje\":\"hola\"}\n201 {\"id\":3,\"nombre\":\"Cable\"}\n405 {\"error\":\"método no permitido\"}\n"
+ },
+ "8.2": {
+  "ej": "9\nuva\n",
+  "sol": "[2 4]\n[10 20 30]\n9.25\n"
+ },
+ "8.3": {
+  "ej": "{1 Aprender Go false}\n1\n",
+  "sol": "[{2 Hacer un backend false}]\n[{\"id\":1,\"titulo\":\"Estudiar Go\",\"hecha\":true},{\"id\":2,\"titulo\":\"Hacer un backend\",\"hecha\":false}] <nil>\n"
+ }
+}

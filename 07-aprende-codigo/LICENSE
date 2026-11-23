@@ -1,0 +1,32 @@
+Aprende código by Bilsop
+Copyright (c) 2026 Bilsop Solutions.⁠​‌​​​​‌​​‌​​‌​​‌​‌​​‌‌​​​‌​‌​​‌‌​‌​​‌‌‌‌​‌​‌​​​​​​‌‌‌​‌​​​‌‌​‌‌‌​​‌‌​‌​‌​‌‌​​​‌‌​‌‌​​‌‌​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​‌‌​‌‌​​‌​​​​‌‌​‌​‌​​‌‌‌​​​​​‌‌‌​​​​‌‌​​​‌‌​‌‌​​‌​​​​‌‌‌​​​​‌‌​​​‌‌​‌‌​​‌​​⁠ Todos los derechos reservados.
+
+LICENCIA DE SOLO LECTURA (código disponible para consulta, no de código abierto)
+
+Este repositorio se publica únicamente como muestra de portafolio. Se permite:
+  - Ver y leer el código fuente y el contenido en la plataforma donde se publica.
+
+Sin autorización previa y por escrito de Bilsop Solutions NO se permite:
+  - Copiar, descargar para redistribuir, modificar, adaptar, traducir o crear obras derivadas,
+    total o parcialmente (código, lecciones, ejercicios, textos, diseño, marca o mascota).
+  - Usar el software o su contenido con fines comerciales o educativos propios.
+  - Publicarlo, alojarlo, sublicenciarlo o venderlo.
+  - Quitar o alterar este aviso, los avisos de autoría o las marcas de identificación del proyecto.
+
+La autoría y la fecha de este código están respaldadas por commits firmados y por un sello de tiempo
+criptográfico (carpeta FIRMA/). El uso no autorizado podrá ser reclamado conforme a la ley de derechos de autor.
+
+COMPONENTES DE TERCEROS: esta licencia no se aplica a los componentes de terceros incluidos, que conservan
+sus propias licencias: Pyodide (public/vendor/pyodide, MPL-2.0), TypeScript (public/vendor/typescript, Apache-2.0),
+sql.js (public/vendor/sqljs, MIT), las tipografías Inter y JetBrains Mono (public/fonts, SIL OFL 1.1) y los
+íconos de lenguajes Devicon (public/img/lang, MIT).
+
+EL SOFTWARE SE MUESTRA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO.
+
+Para solicitar permisos: Bilsop Solutions.
+
+---
+
+English summary: All rights reserved. This source is published for viewing only as a portfolio sample.
+No copying, modification, redistribution, or commercial/educational use without prior written permission
+from Bilsop Solutions. Removing authorship notices or identification marks is prohibited.

@@ -1,0 +1,74 @@
+{
+ "1.1": {
+  "ej": "¡Hola, mundo!\nEstoy aprendiendo PHP.\n5\n2 + 3 = 5\nMucho gusto, Ana - 3 letras\n",
+  "sol": "Hola, Ana\nMeta: construir un juego\nAna -> construir un juego\nLetras en tu nombre: 3\n"
+ },
+ "1.2": {
+  "ej": "Hola Ana, tienes 25 años.\ninteger double boolean\nPrecio con IVA: 22.9885\nfloat(0.30000000000000004)\nint(15)\n",
+  "sol": "Subtotal: 50\nIVA: 7.5\nTotal: 57.5\nCada unidad cuesta: 14.375\n"
+ },
+ "1.3": {
+  "ej": "¿Cómo te llamas? ¿Cuántos años tienes? Hola, Ana. En 10 años tendrás 35.\n",
+  "sol": "100 °C = 212 °F = 373.15 K\n"
+ },
+ "2.1": {
+  "ej": "Aprobado\nDía 3: Miércoles\nPasas\nvalor por defecto\n",
+  "sol": "Febrero de 1900: 28\nFebrero de 2000: 29\nFebrero de 2024: 29\n"
+ },
+ "2.2": {
+  "ej": "Vuelta 1\nVuelta 2\nVuelta 3\nCuenta atrás: 3\nCuenta atrás: 2\nCuenta atrás: 1\nColor: rojo\nColor: azul\n",
+  "sol": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\nFizz: 4, Buzz: 2, FizzBuzz: 1\n"
+ },
+ "3.1": {
+  "ej": "Tengo 4 frutas; la primera es manzana.\nnombre: Ana\nedad: 25\nciudad: Quito\nSin teléfono\nsin dato\n",
+  "sol": "Mínimo: 2\nMáximo: 12\nPromedio: 6.5\nPor encima del promedio: 3\n"
+ },
+ "3.2": {
+  "ej": "Hola, amigo\nHola, Ana\n6\n42\n",
+  "sol": "2\n3\n5\n7\n11\n13\n17\n19\n23\n29\n"
+ },
+ "4.1": {
+  "ej": "PHP ES GENIAL\n13 letras\nPHP es poderoso\nPHP\nArray\n(\n    [0] => PHP\n    [1] => es\n    [2] => genial\n)\na-b-c\n3.14\n5\n",
+  "sol": "Anita lava la tina: sí\nPHP: sí\n"
+ },
+ "4.2": {
+  "ej": "2,4,6\n2,4,6,8,10,12\n21\nAna, Luis\n",
+  "sol": "2,4,6\n1,4,9\n60\nqueso,pan,te\n{\"p\":2,\"q\":1}\n"
+ },
+ "5.1": {
+  "ej": "{\"id\":1,\"nombre\":\"Teclado\",\"precio\":25.5,\"etiquetas\":[\"pc\",\"usb\"]}\nAna compró 2 Mouse\n{\n    \"ok\": true,\n    \"datos\": []\n}\n",
+  "sol": "{\"cliente\":\"Ana\",\"unidades\":3,\"total\":49}\n{\"ok\":true,\"datos\":{\"id\":1}}\n"
+ },
+ "5.2": {
+  "ej": "Hola, soy Ana\nAna tiene 25 años\n26\n",
+  "sol": "Hola, soy Ana\n25 -> 26\n"
+ },
+ "6.1": {
+  "ej": "clics: 2\nError: Cannot modify readonly property Contador::$nombre\n",
+  "sol": "Ana: 120\n"
+ },
+ "6.2": {
+  "ej": "Rectangulo con área 12\nSoy Rectangulo\nbool(true)\n",
+  "sol": "Circulo con área 12.57\nCuadrado con área 9\n13\n"
+ },
+ "7.1": {
+  "ej": "5\nError: No se puede dividir entre cero\nFin del cálculo\n",
+  "sol": "25 -> 25\nabc -> null\n200 -> null\n"
+ },
+ "7.2": {
+  "ej": "hecho -> Listo\nNULL\n2 estados\n",
+  "sol": "Hecho\n4,6\n"
+ },
+ "8.1": {
+  "ej": "15/03/2024\n2024-04-04\n5\n359 días\n2024-03-15\n",
+  "sol": "25/12/2024\n2024-03-01\n60\nfin de semana\n2024-06-17\n"
+ },
+ "8.2": {
+  "ej": "{\"status\":200,\"body\":{\"saludo\":\"Hola\"}}\n{\"status\":404,\"body\":{\"error\":\"Idioma no encontrado\"}}\n",
+  "sol": "{\"status\":200,\"body\":{\"id\":2,\"nombre\":\"Mouse\",\"precio\":12}}\n{\"status\":201,\"body\":{\"id\":3,\"nombre\":\"Monitor\",\"precio\":150}}\n"
+ },
+ "8.3": {
+  "ej": "a: 3\nb: 2\nc: 1\n",
+  "sol": "Tarea 1 agregada\nTarea 2 agregada\nCompletada\n[x] Comprar pan\n[ ] Estudiar PHP\nPendientes: 1\n"
+ }
+}

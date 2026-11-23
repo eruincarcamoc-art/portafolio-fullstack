@@ -1,0 +1,74 @@
+{
+ "1.1": {
+  "ej": "¡Hola, mundo!\nEstoy aprendiendo Python.\n5\n2 + 3 = 5\n¿Cómo te llamas? Mucho gusto, Ana - 3 letras\n",
+  "sol": "Hola, Ana\nMeta: construir un juego\nAna -> construir un juego\nLetras en tu nombre: 3\n"
+ },
+ "1.2": {
+  "ej": "Ana tiene 25 años y mide 1.75 m\nEl próximo año tendrá 26\n<class 'str'> <class 'int'> <class 'bool'> <class 'NoneType'>\n7 / 2 = 3.5\n7 // 2 = 3\n7 % 2 = 1\n2 ** 10 = 1024\n0.1 + 0.2 = 0.30000000000000004\n",
+  "sol": "Subtotal: 50.0\nIVA: 7.5\nTotal: 57.5\nCada unidad cuesta: 14.375\n"
+ },
+ "1.3": {
+  "ej": "¿Cómo te llamas? ¿Cuántos años tienes? Hola, Ana.\nEl año que viene tendrás 21.\nTu edad como texto repetida 2 veces: 2020\n",
+  "sol": "100.0°C = 212.0°F = 373.15 K\n"
+ },
+ "2.1": {
+  "ej": "Aprobado\nPuede votar\nRango válido: True\n¿Tiene 'a'? True\n",
+  "sol": "Días: 29\n"
+ },
+ "2.2": {
+  "ej": "Vuelta 1\nVuelta 2\nVuelta 3\nCuenta regresiva: 3\nCuenta regresiva: 2\nCuenta regresiva: 1\n0 pera\n1 uva\n2 kiwi\nimpar: 1\nimpar: 3\nimpar: 5\nimpar: 7\n",
+  "sol": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\nFizz: 4, Buzz: 2, FizzBuzz: 1\n"
+ },
+ "3.1": {
+  "ej": "Hola, Ana\nBuenas, Luis\n¿4 es par? True\n¿7 es par? False\n",
+  "sol": "2\n3\n5\n7\n11\n13\n17\n19\n23\n29\n"
+ },
+ "3.2": {
+  "ej": "[5, 3, 8, 1, 10] tiene 5 elementos\nPrimero: 5 Último: 10\nCortes: [3, 8] [10, 1, 8, 3, 5]\nsorted: [1, 3, 5, 8, 10] original: [5, 3, 8, 1, 10]\nsuma: 27 mayor: 10\nmenor = 1 mayor = 10\n",
+  "sol": "(9, 2)\n5.5\n[7, 2, 9, 4] [4, 9, 2, 7]\n"
+ },
+ "4.1": {
+  "ej": "APRENDER PYTHON ES DIVERTIDO\n['Aprender', 'Python', 'es', 'divertido']\na-b-c\nAprender Python es genial\n¿Empieza con Aprender? True\nAl revés: oditrevid se nohtyP rednerpA\nPrecio: $1,234.50\nTicket n.º 0007\n     Ana|Luis    |\n",
+  "sol": "True\nA.M.L.\n"
+ },
+ "4.2": {
+  "ej": "cuadrados: [1, 4, 9, 16, 25, 36]\npares: [2, 4, 6]\nsuma de cuadrados: 91\n['MANZANA']\n{'kiwi': 4, 'manzana': 7, 'pera': 4}\n['kiwi', 'pera', 'manzana']\n[('kiwi', 1), ('manzana', 2), ('pera', 3)]\n¿alguno > 5? True\n",
+  "sol": "[2, 4] [1, 4, 9, 16, 25] 15\n"
+ },
+ "5.1": {
+  "ej": "Ana sin teléfono\nnombre -> Ana\nedad -> 26\ndireccion -> {'ciudad': 'Quito'}\nactivo -> True\nCiudad: Quito\n{'b': 1, 'a': 3, 'n': 2}\n{1, 2, 3}\n{2, 3}\n",
+  "sol": "{'el': 2, 'gato': 1, 'y': 1, 'perro': 1}\n[3, 1, 2]\nDesconocida\n"
+ },
+ "5.2": {
+  "ej": "Ana True vip None\n<class 'dict'>\n{\"ok\": true, \"mensaje\": \"Guardado\", \"ids\": [1, 2]}\n{\n  \"ok\": true,\n  \"mensaje\": \"Guardado\",\n  \"ids\": [\n    1,\n    2\n  ]\n}\n",
+  "sol": "{'cliente': 'Ana', 'unidades': 4, 'total': 10.0}\n{\"cliente\": \"Ana\", \"total\": 10.0}\n"
+ },
+ "6.1": {
+  "ej": "Rex dice: ¡guau!\nPerro(Rex, 4 años) 4\n",
+  "sol": "Ana: $120.00\n"
+ },
+ "6.2": {
+  "ej": "Círculo con área 3.14\nCuadrado con área 9.00\n",
+  "sol": "7.14\n"
+ },
+ "7.1": {
+  "ej": "10 -> 10.0\n(revisado 10)\nabc -> no es un número\n(revisado abc)\n0 -> no se puede dividir entre cero\n(revisado 0)\nError: faltan 30 para retirar\n",
+  "sol": "25 -1 -1\n"
+ },
+ "7.2": {
+  "ej": "1 Hola\n2 desde un archivo\n3 línea añadida\nEse archivo no existe\n",
+  "sol": "[7.0, 8.5, 10.0, 9.0]\n"
+ },
+ "8.1": {
+  "ej": "Días entre fechas: 60\nDía de la semana (0 = lunes): 0\n[('a', 5), ('b', 2)]\nsumar se llamó 2 veces\n[3, 2, 1]\n",
+  "sol": "60\nlunes\n[('a', 3), ('b', 2)]\n"
+ },
+ "8.2": {
+  "ej": "GET /hola -> {'status': 200, 'body': {'mensaje': '¡Hola desde el backend!'}}\nGET /salud -> {'status': 200, 'body': {'ok': True}}\nGET /nada -> {'status': 404, 'body': {'error': 'no encontrado'}}\n",
+  "sol": "{'status': 200, 'body': [{'id': 1, 'nombre': 'Teclado', 'precio': 30}, {'id': 2, 'nombre': 'Mouse', 'precio': 12}]}\n{'status': 201, 'body': {'id': 3, 'nombre': 'Monitor', 'precio': 150}}\n"
+ },
+ "8.3": {
+  "ej": "1 agregar, 2 listar, 0 salir > Título: 1 agregar, 2 listar, 0 salir > Título: 1 agregar, 2 listar, 0 salir > [ ] Leche\n[ ] Pan\n1 agregar, 2 listar, 0 salir > ¡Hasta luego!\n",
+  "sol": "Completada\n[x] Comprar pan\n[ ] Estudiar Python\nPendientes: 1\n"
+ }
+}

@@ -1,0 +1,8 @@
+**
+!runner.py
+!engines
+!courses
+!vendor
+!cloud/runner/worker.py
+**/__pycache__
+!cloud/runner/entrypoint.sh

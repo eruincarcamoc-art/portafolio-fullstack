@@ -1,0 +1,499 @@
+{
+"js_syntax": [
+[
+"missing \\) after argument list",
+"Falta cerrar un paréntesis `)` en una llamada, o falta un `+` o una `,` entre dos valores."
+],
+[
+"Unexpected end of input",
+"Falta cerrar una llave `}`, un paréntesis `)` o un corchete `]` en alguna parte."
+],
+[
+"Invalid or unexpected token",
+"Hay un texto sin su comilla de cierre o un carácter extraño (¿comillas tipográficas “ ” copiadas de un documento?)."
+],
+[
+"Unexpected string",
+"Hay dos textos seguidos: falta un `+`, una `,` o un operador entre ellos."
+],
+[
+"Unexpected identifier",
+"Hay un nombre donde JavaScript no lo esperaba: ¿falta una `,`, un operador o cerrar comillas en la línea anterior?"
+],
+[
+"Unexpected number",
+"Hay un número donde JavaScript no lo esperaba: ¿falta un operador o una `,`?"
+],
+[
+"Unexpected token '\\}'",
+"Sobra una llave `}` o falta abrir una `{` antes."
+],
+[
+"Unexpected token '\\)'",
+"Sobra un paréntesis `)` o falta abrir uno antes."
+],
+[
+"Unexpected token",
+"Hay algo fuera de lugar: revisa llaves, paréntesis y comas de esta línea y la anterior."
+],
+[
+"has already been declared",
+"Declaraste dos veces el mismo nombre con `let`, `const` o `class`. Usa otro nombre o quita la segunda declaración."
+],
+[
+"Missing initializer in const declaration",
+"Una constante `const` necesita su valor en la misma línea: `const x = 5;`."
+],
+[
+"Illegal return statement",
+"Hay un `return` fuera de una función."
+],
+[
+"await is only valid",
+"`await` solo funciona dentro de una función `async`."
+],
+[
+"Cannot use import statement",
+"Aquí el programa es un archivo simple: no uses `import`; todo va en el mismo archivo."
+],
+[
+"Unexpected token 'export'",
+"Aquí el programa es un archivo simple: no uses `export`."
+],
+[
+"Invalid left-hand side in assignment",
+"Estás asignando a algo que no es una variable. ¿Querías comparar con `===` en vez de `=`?"
+]
+],
+"js_runtime": [
+[
+"ReferenceError: (\\S+) is not defined",
+"JavaScript no conoce ese nombre. Revisa mayúsculas y minúsculas y que esté declarado con `let`, `const` o `function`."
+],
+[
+"Cannot access '[^']+' before initialization",
+"Usas una variable `let`/`const` antes de la línea donde la declaras."
+],
+[
+"Assignment to constant variable",
+"Intentaste cambiar una `const`. Si su valor debe cambiar, declárala con `let`."
+],
+[
+"Cannot read properties of (undefined|null)",
+"Usaste `.algo` sobre un valor `undefined` o `null`: esa variable no tiene lo que crees (¿índice fuera de rango o propiedad mal escrita?)."
+],
+[
+"Cannot set properties of (undefined|null)",
+"Intentaste guardar una propiedad en algo que vale `undefined` o `null`."
+],
+[
+"is not a function",
+"Llamas con `()` a algo que no es una función. Revisa el nombre del método (mayúsculas, plural) y el tipo del valor."
+],
+[
+"is not a constructor",
+"Usaste `new` con algo que no es una clase."
+],
+[
+"is not iterable",
+"Intentaste recorrer con `for...of` o `...` algo que no es un arreglo ni una lista."
+],
+[
+"Maximum call stack size exceeded",
+"Recursión sin fin: falta el caso base o no se acerca a él."
+],
+[
+"Invalid array length",
+"Creaste un arreglo con un tamaño negativo o no entero."
+],
+[
+"is not valid JSON|Unexpected token .* in JSON|Unexpected end of JSON input",
+"`JSON.parse` recibió un texto que no es JSON válido (las claves y textos van entre comillas dobles)."
+],
+[
+"heap out of memory|Allocation failed",
+"El programa usó demasiada memoria (¿un arreglo que crece sin parar?)."
+],
+[
+"Class constructor .* cannot be invoked without 'new'",
+"Para crear un objeto de una clase hay que usar `new`."
+],
+[
+"must call super constructor|Must call super",
+"En una clase hija, llama a `super(...)` al inicio del constructor, antes de usar `this`."
+]
+],
+"ts_codes": {
+"2322": "El tipo del valor no coincide con el tipo declarado. Revisa qué tipo espera la variable y qué le estás dando.",
+"2345": "Le pasas a la función un argumento de tipo distinto al que pide su parámetro. Revisa el tipo del argumento.",
+"2339": "Ese objeto no tiene esa propiedad o método (¿ortografía, mayúsculas o falta declararla en el tipo?).",
+"2304": "TypeScript no conoce ese nombre: revisa mayúsculas y que esté declarado.",
+"2552": "Nombre no encontrado; ¿quisiste escribir el que sugiere el mensaje?",
+"7006": "Falta el tipo de un parámetro: escríbelo, por ejemplo `(x: number)`.",
+"7005": "Falta el tipo de una variable: anótalo con `: tipo`.",
+"7031": "Falta el tipo de un elemento: anótalo con `: tipo`.",
+"2531": "El valor puede ser `null`. Compruébalo con un `if` (estrechamiento) antes de usarlo.",
+"18047": "El valor puede ser `null`. Compruébalo con un `if` antes de usar sus propiedades.",
+"18048": "El valor puede ser `undefined`. Compruébalo con un `if` o usa `?.` y `??`.",
+"2532": "El valor puede ser `undefined`. Compruébalo con un `if` o usa `?.`.",
+"18046": "El valor es de tipo `unknown`: estréchalo con `typeof` antes de usarlo.",
+"2571": "El valor es de tipo `unknown`: estréchalo con `typeof` primero.",
+"2554": "La cantidad de argumentos no coincide con los parámetros de la función.",
+"2555": "Faltan argumentos obligatorios en la llamada.",
+"2741": "Al objeto le falta una propiedad obligatoria del tipo.",
+"2353": "Escribiste una propiedad que el tipo no declara (¿error de ortografía?).",
+"2540": "Esa propiedad es `readonly`: no se puede modificar.",
+"2588": "Intentas reasignar una `const`. Si debe cambiar, usa `let`.",
+"2451": "Declaraste dos veces el mismo nombre en el mismo ámbito.",
+"2300": "Declaraste dos veces el mismo nombre en el mismo ámbito.",
+"2367": "Comparas tipos que nunca pueden ser iguales (¿un literal mal escrito?).",
+"2365": "Ese operador no se puede aplicar a esos tipos.",
+"2362": "Un lado de la operación aritmética debe ser `number`.",
+"2363": "Un lado de la operación aritmética debe ser `number`.",
+"2355": "Una función con tipo de retorno debe devolver un valor en todos los caminos.",
+"2366": "Falta un `return` en algún camino de la función.",
+"2416": "Ese miembro no es compatible con el de la clase padre.",
+"2341": "Ese miembro es `private`: solo se usa dentro de su clase.",
+"2445": "Ese miembro es `protected`: solo se usa dentro de la clase y sus hijas.",
+"2515": "La clase hija debe implementar los miembros abstractos del padre.",
+"2420": "La clase no cumple todo lo que pide la interfaz.",
+"2564": "Una propiedad de la clase no se inicializa: dale un valor o asígnala en el constructor.",
+"2769": "Ninguna versión de la función acepta esos argumentos.",
+"2349": "Llamas con `()` a algo que no es una función.",
+"2693": "Usas un tipo como si fuera un valor.",
+"2749": "Usas un valor donde se esperaba un tipo (usa `typeof valor`).",
+"2314": "Un tipo genérico necesita sus argumentos de tipo, por ejemplo `Array<number>`.",
+"2344": "Ese tipo no cumple la restricción del genérico (`extends`).",
+"2448": "Usas una variable antes de la línea donde la declaras.",
+"2454": "Usas una variable antes de darle valor.",
+"7053": "No se puede indexar el objeto con esa clave: su tipo no lo permite.",
+"1005": "Falta un símbolo (`;`, `,`, `)`, `}`...) cerca de esa posición.",
+"1109": "Falta una expresión: algo quedó a medias.",
+"1128": "Falta una declaración o sobra una llave `}`.",
+"1002": "Un texto quedó sin su comilla de cierre.",
+"1003": "Se esperaba un nombre (identificador) en esa posición.",
+"1068": "Código inesperado: revisa llaves y paréntesis.",
+"1434": "Palabra inesperada: ¿falta un `;` o una palabra clave?",
+"1155": "Una `const` necesita su valor inicial: `const x = 5;`."
+},
+"ts_runtime": [
+[
+"Cannot read properties of (undefined|null)",
+"Usaste `.algo` sobre un valor `undefined` o `null` (un dato de fuera del tipo, como JSON o `as`, no trajo lo esperado)."
+],
+[
+"is not a function",
+"Llamas con `()` a algo que no es una función."
+],
+[
+"is not defined",
+"Ese nombre no existe en tiempo de ejecución."
+],
+[
+"Maximum call stack size exceeded",
+"Recursión sin fin: falta el caso base o no se acerca a él."
+],
+[
+"Cannot access '[^']+' before initialization",
+"Usas una variable antes de la línea donde la declaras."
+],
+[
+"is not valid JSON|Unexpected token .* in JSON|Unexpected end of JSON input",
+"`JSON.parse` recibió un texto que no es JSON válido."
+],
+[
+"Class constructor .* cannot be invoked without 'new'",
+"Para crear un objeto de una clase hay que usar `new`."
+],
+[
+"is not iterable",
+"Intentaste recorrer algo que no es un arreglo."
+],
+[
+"heap out of memory",
+"El programa usó demasiada memoria."
+]
+],
+"py_syntax": [
+[
+"expected ':'",
+"Falta `:` (dos puntos) al final de la línea de un `if`, `for`, `while`, `def`, `class`, `else`, `try`..."
+],
+[
+"expected an indented block",
+"Después de los dos puntos la siguiente línea debe ir sangrada (indentada) con 4 espacios."
+],
+[
+"unexpected indent",
+"Esta línea tiene más sangría de la que debería. Alinéala con la anterior."
+],
+[
+"unindent does not match|inconsistent use of tabs|TabError",
+"La sangría no es consistente: no mezcles tabuladores y espacios; usa siempre 4 espacios."
+],
+[
+"was never closed",
+"Abriste un paréntesis, corchete o llave y nunca lo cerraste. Revisa esta línea y la siguiente."
+],
+[
+"unmatched '[\\)\\]\\}]'|closing parenthesis",
+"Hay un paréntesis, corchete o llave de cierre que no coincide con ninguno abierto."
+],
+[
+"unterminated (triple-quoted )?string|EOL while scanning|unterminated f-string",
+"A un texto le falta la comilla de cierre."
+],
+[
+"Perhaps you forgot a comma",
+"Falta una coma entre dos valores, o un operador. Revisa esa línea."
+],
+[
+"Maybe you meant '=='",
+"Para comparar se usa `==`; un solo `=` es para asignar."
+],
+[
+"cannot assign to (literal|expression|function call)",
+"Solo puedes asignar a un nombre de variable. Para comparar usa `==`."
+],
+[
+"Missing parentheses in call to 'print'",
+"En Python 3 `print` lleva paréntesis: `print(\"hola\")`."
+],
+[
+"'return' outside function",
+"`return` solo va dentro de una función `def`. Revisa la sangría."
+],
+[
+"expected 'except' or 'finally'",
+"Un `try` necesita al menos un `except` o un `finally`."
+],
+[
+"positional argument follows keyword argument",
+"Primero van los argumentos normales y después los de forma nombre=valor."
+],
+[
+"invalid decimal literal|invalid character|invalid non-printable",
+"Hay un carácter raro o un nombre que empieza con número. Revisa comillas “tipográficas” y espacios invisibles."
+],
+[
+"f-string",
+"Revisa tu f-string: llaves `{}` bien cerradas y comillas distintas a las del texto exterior."
+],
+[
+"invalid syntax",
+"Python no entiende esta línea. Mira la anterior: suele faltar un `:`, una coma, un paréntesis o una comilla."
+]
+],
+"py_runtime": [
+[
+"UnboundLocalError",
+"Usas una variable local antes de darle valor (¿la asignas dentro de la función y la lees antes?)."
+],
+[
+"NameError: name '(.+?)' is not defined",
+"Python no conoce ese nombre. Revisa mayúsculas, que esté definido antes de usarlo y que no tenga una errata."
+],
+[
+"TypeError: can only concatenate str",
+"No puedes sumar texto con número. Convierte con `str(n)` o usa una f-string."
+],
+[
+"TypeError: unsupported operand",
+"Esa operación no funciona entre esos tipos (por ejemplo texto y número). Convierte con `int()`, `float()` o `str()`."
+],
+[
+"TypeError: .*missing \\d+ required positional argument|takes \\d+ positional arguments? but",
+"Llamaste a la función con una cantidad de argumentos distinta a la que declaraste."
+],
+[
+"TypeError: '.+' object is not callable",
+"Pusiste `()` a algo que no es una función (¿pisaste el nombre de una función con una variable?)."
+],
+[
+"TypeError: '.+' object is not subscriptable",
+"Usas `[ ]` sobre algo que no es lista, texto ni diccionario (¿es `None`? ¿olvidaste el `return`?)."
+],
+[
+"TypeError: '.+' object is not iterable",
+"Intentas recorrer algo que no es una secuencia (un número, por ejemplo). Usa `range(n)`."
+],
+[
+"TypeError: '.+' object cannot be interpreted as an integer",
+"Ahí se esperaba un entero: convierte con `int()` o usa `//`."
+],
+[
+"TypeError: .*NoneType",
+"Una variable vale `None` (¿una función sin `return`?)."
+],
+[
+"TypeError",
+"Mezclaste tipos de datos que no son compatibles. Revisa qué tipo tiene cada valor con `type(x)`."
+],
+[
+"IndexError",
+"Pediste una posición que no existe en la lista o el texto. El último índice es `len(x) - 1`."
+],
+[
+"KeyError",
+"Esa clave no existe en el diccionario. Usa `dic.get(clave)` o revisa con `in`."
+],
+[
+"ZeroDivisionError",
+"Dividiste entre cero. Comprueba el divisor antes de dividir."
+],
+[
+"ValueError: invalid literal for int|ValueError: could not convert string to float",
+"Intentaste convertir a número un texto que no lo es (por ejemplo `int(\"abc\")`)."
+],
+[
+"ValueError: .*unpack",
+"Al desempaquetar, la cantidad de variables no coincide con la de valores."
+],
+[
+"ValueError",
+"La función recibió un valor del tipo correcto pero que no puede usar."
+],
+[
+"AttributeError: .*NoneType",
+"Llamas a un método sobre `None`. ¿Olvidaste un `return`?"
+],
+[
+"AttributeError",
+"Ese objeto no tiene ese atributo o método. Revisa el nombre (mayúsculas) y el tipo del objeto."
+],
+[
+"RecursionError",
+"Recursión sin fin: falta el caso base o no se acerca a él."
+],
+[
+"EOFError",
+"El programa quiso leer más datos de los que hay en la entrada. Escribe los datos en el cuadro de entrada."
+],
+[
+"ModuleNotFoundError|ImportError",
+"Ese módulo no existe o no está instalado. Revisa el nombre del `import`."
+],
+[
+"FileNotFoundError",
+"No existe ese archivo. Revisa el nombre y la ruta."
+],
+[
+"JSONDecodeError",
+"Ese texto no es JSON válido: JSON exige comillas dobles y sin comas sobrantes."
+],
+[
+"StopIteration",
+"El generador o iterador ya no tiene más valores."
+],
+[
+"IndentationError|TabError",
+"Problema de sangría: usa siempre 4 espacios."
+],
+[
+"MemoryError",
+"El programa usó demasiada memoria."
+]
+],
+"sql": [
+[
+"near \"from\": syntax error",
+"Hay un error justo antes de FROM: ¿sobra una coma después de la última columna o falta alguna columna?"
+],
+[
+"near \",\": syntax error",
+"Hay una coma que sobra o falta una columna o un valor junto a ella."
+],
+[
+"near \"\\)\": syntax error",
+"Hay un paréntesis `)` de más, o falta algo antes de cerrarlo."
+],
+[
+"near \"where\": syntax error",
+"Revisa lo que va antes de WHERE: ¿falta el nombre de la tabla o sobra una coma?"
+],
+[
+"near \"(group|order|having|limit)\": syntax error",
+"Las cláusulas van en este orden: SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT."
+],
+[
+"near \"(select|insert|update|delete|create)\": syntax error",
+"Seguramente falta el `;` al final de la sentencia anterior."
+],
+[
+"incomplete input",
+"La sentencia quedó a medias: falta el `;` final, o cerrar un paréntesis o unas comillas."
+],
+[
+"unrecognized token",
+"Hay unas comillas sin cerrar o un carácter extraño (¿comillas tipográficas “ ” copiadas de un documento?). Los textos van con comillas simples 'así'."
+],
+[
+"syntax error",
+"SQL no entendió la sentencia: revisa comas, paréntesis, comillas y que termine en `;`."
+],
+[
+"no such (table|view|index)",
+"Esa tabla (o vista, o índice) no existe. Revisa cómo se escribe su nombre en el enunciado."
+],
+[
+"no such column",
+"Esa columna no existe en la tabla. Revisa su nombre; si querías un texto, va entre comillas simples 'así'."
+],
+[
+"ambiguous column name",
+"Ese nombre de columna está en más de una tabla: ponle el alias de la tabla delante, como `c.id`."
+],
+[
+"no such function",
+"SQLite no conoce esa función. Revisa cómo se escribe (COUNT, SUM, AVG, ROUND, UPPER...)."
+],
+[
+"misuse of aggregate|aggregate functions are not allowed",
+"No puedes usar COUNT, SUM, AVG... en WHERE: para filtrar por un agregado usa HAVING (después de GROUP BY)."
+],
+[
+"UNIQUE constraint failed",
+"Ese valor ya existe en una columna que debe ser única (UNIQUE o clave primaria)."
+],
+[
+"NOT NULL constraint failed",
+"Esa columna no acepta NULL: te falta darle un valor en el INSERT."
+],
+[
+"FOREIGN KEY constraint failed",
+"Esa clave foránea apunta a una fila que no existe (o la fila que borras aún está referenciada)."
+],
+[
+"CHECK constraint failed",
+"El valor no cumple la regla CHECK de la tabla."
+],
+[
+"table \\S+ has \\d+ columns? but \\d+ values? (was|were) supplied|values for \\d+ columns?",
+"La cantidad de valores no coincide con la de columnas. Nombra las columnas: INSERT INTO tabla (a, b) VALUES (1, 2)."
+],
+[
+"already exists",
+"Ya existe una tabla, vista o índice con ese nombre."
+],
+[
+"within a transaction|no transaction is active",
+"Cada BEGIN se cierra con un COMMIT o un ROLLBACK; no abras otra transacción antes ni cierres una que no abriste."
+],
+[
+"sub-select returns \\d+ columns|only a single result allowed",
+"La subconsulta debe devolver exactamente una columna."
+],
+[
+"ORDER BY term|GROUP BY term",
+"Ese ORDER BY (o GROUP BY) usa un nombre o número de columna que no existe en el SELECT."
+],
+[
+"datatype mismatch",
+"Un valor no es del tipo que la columna exige."
+],
+[
+"interrupted",
+"La consulta trabajó demasiado: ¿falta una condición de parada o un JOIN sin ON?"
+]
+]
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7B61FF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>⁠​‌​​​​‌​​‌​​‌​​‌​‌​​‌‌​​​‌​‌​​‌‌​‌​​‌‌‌‌​‌​‌​​​​​​‌‌‌​‌​​​‌‌​‌‌‌​​‌‌​‌​‌​‌‌​​​‌‌​‌‌​​‌‌​​​‌‌​‌‌‌​​‌‌​‌​​​​‌‌​​‌‌​‌‌​​‌​​​​‌‌​‌​‌​​‌‌‌​​​​​‌‌‌​​​​‌‌​​​‌‌​‌‌​​‌​​​​‌‌‌​​​​‌‌​​​‌‌​‌‌​​‌​​⁠Aprende código</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#inicio" aria-label="Aprende código de Bilsop Solutions, inicio"><img class="brand-mark" src="img/bilsop-mark.png" alt="" width="34" height="34"><span class="bt">Aprende <span>código</span><small>by Bilsop</small></span></a>
+    <div class="langs" id="langs" role="group" aria-label="Lenguaje del curso"></div>
+    <div class="hud" id="hud"></div>
+    <div class="top-tools">
+      <button class="sidebtn" id="sideBtn" aria-controls="side" aria-expanded="false" title="Ver todas las lecciones"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="4.5" cy="6" r="1.7" fill="currentColor"/><circle cx="4.5" cy="12" r="1.7" fill="currentColor"/><circle cx="4.5" cy="18" r="1.7" fill="currentColor"/></svg><span>Temario</span></button>
+      <button class="ib" id="sndBtn" aria-label="Silenciar sonidos" title="Sonidos"></button>
+      <button class="ib" id="themeBtn" aria-label="Cambiar tema claro u oscuro" title="Tema"></button>
+    </div>
+  </div>
+</header>
+<div class="shell">
+  <nav class="side" id="side" aria-label="Temario"></nav>
+  <main class="main"><div class="page" id="page"><p class="lead">Cargando tu curso…</p></div></main>
+  <aside class="aside" id="aside" aria-label="Tu progreso"></aside>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<nav class="tabs" id="tabs" aria-label="Secciones"></nav>
+<dialog id="goalDlg" aria-label="Meta diaria"></dialog>
+<dialog id="langDlg" class="langdlg" aria-label="Elegir lenguaje"></dialog>
+<span class="net" id="net" role="status"><i></i><span></span></span>
+<div id="toasts" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="/cloud.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
