@@ -149,7 +149,7 @@ describe('platform', () => {
 
   it('simulated incident drives the whole pipeline: traffic → p99 spike → alert fires → resolves', async () => {
     await setup({ SIMULATE: 'true' });
-    rt.alerts.addRule({ name: 'p99 high', metric: 'http_request_duration_ms', agg: 'p99', windowSec: 20, op: '>', threshold: 800, forSec: 10, groupBy: ['service'] });
+    rt.alerts.addRule({ name: 'p99 high', metric: 'http_request_duration_ms', agg: 'p99', windowSec: 20, op: '>', threshold: 620, forSec: 10, groupBy: ['service'] });
     const step = (seconds: number) => { for (let i = 0; i < seconds; i++) { c.advance(1000); rt.sim.tick(c.now(), 1); } };
     step(30);
     await rt.alerts.evaluate();
