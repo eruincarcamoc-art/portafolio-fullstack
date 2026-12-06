@@ -12,11 +12,11 @@
     "migrate": "tsx src/db/migrate-cli.ts"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.5.16",
+    "@electric-sql/pglite": "^0.6.1",
     "@fastify/cors": "^11.4.3",
     "@fastify/helmet": "^13.2.0",
-    "@fastify/jwt": "^10.2.8",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/jwt": "^10.2.9",
+    "@fastify/rate-limit": "^11.3.0",
     "bcryptjs": "^3.0.3",
     "fastify": "^5.12.8",
     "pg": "^8.23.1",
@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
