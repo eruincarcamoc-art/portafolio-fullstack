@@ -34,7 +34,7 @@ function makePoints(n: number, tBase: number, seriesCount: number) {
 
 // ---------- 1. en proceso ----------
 {
-  const cfg = loadConfig({ NODE_ENV: 'test', DB_PATH: ':memory:', MAX_SERIES_PER_METRIC: '100000', MAX_SERIES_TOTAL: '100000', MAX_PENDING_KEYS: '5000000' } as any);
+  const cfg = loadConfig({ NODE_ENV: 'test', DB_PATH: ':memory:', MAX_SERIES_PER_METRIC: '100000', MAX_SERIES_TOTAL: '100000', MAX_PENDING_KEYS: '5000000' } as Record<string, string>);
   const store = new Store(':memory:', cfg);
   const registry = new SeriesRegistry(cfg.MAX_SERIES_PER_METRIC, cfg.MAX_SERIES_TOTAL);
   const ing = new Ingestor(store, registry, cfg);
@@ -65,7 +65,7 @@ function makePoints(n: number, tBase: number, seriesCount: number) {
 
 // ---------- 2. HTTP de extremo a extremo ----------
 {
-  const cfg = loadConfig({ NODE_ENV: 'test', DB_PATH: ':memory:', MAX_SERIES_PER_METRIC: '100000', MAX_SERIES_TOTAL: '100000', MAX_PENDING_KEYS: '5000000' } as any);
+  const cfg = loadConfig({ NODE_ENV: 'test', DB_PATH: ':memory:', MAX_SERIES_PER_METRIC: '100000', MAX_SERIES_TOTAL: '100000', MAX_PENDING_KEYS: '5000000' } as Record<string, string>);
   const rt = createRuntime(cfg);
   const app = await buildApi(rt);
   await app.listen({ port: 0, host: '127.0.0.1' });

@@ -6,17 +6,17 @@ export function createPgliteDb(dataDir?: string): Db {
   const db = new PGlite(dataDir);
 
   type Tx = {
-    query: (s: string, p?: any[]) => Promise<{ rows: any[] }>;
-    exec: (s: string) => Promise<{ rows: any[] }[]>;
+    query: (s: string, p?: unknown[]) => Promise<{ rows: unknown[] }>;
+    exec: (s: string) => Promise<{ rows: unknown[] }[]>;
   };
   // Sin parámetros usamos exec() (permite varias sentencias, p. ej. migraciones); con parámetros, query().
   const wrap = (tx: Tx): Queryable => ({
     query: async (sql, params) => {
       if (!params || params.length === 0) {
         const res = await tx.exec(sql);
-        return res[res.length - 1]?.rows ?? [];
+        return (res[res.length - 1]?.rows ?? []) as never[];
       }
-      return (await tx.query(sql, params as any[])).rows;
+      return (await tx.query(sql, params)).rows as never[];
     },
   });
 

@@ -51,7 +51,7 @@ export async function buildApp(opts: AppOptions): Promise<FastifyInstance> {
     if (err instanceof RateLimited) return reply.status(429).header('Retry-After', String(err.retryAfterSec)).send({ error: 'rate_limited', message: err.message });
     if (err instanceof BudgetExceeded) return reply.status(429).send({ error: 'budget_exceeded', message: err.message });
     if (err instanceof ProviderError) return reply.status(503).send({ error: 'provider_unavailable', message: 'The AI provider is temporarily unavailable. Please retry.' });
-    const status = (err as any).statusCode as number | undefined;
+    const status = (err as { statusCode?: number }).statusCode;
     if (status && status < 500) return reply.status(status).send({ error: 'bad_request', message: (err as Error).message });
     app.log.error(err);
     return reply.status(500).send({ error: 'internal' });
@@ -132,7 +132,7 @@ export async function buildApp(opts: AppOptions): Promise<FastifyInstance> {
   });
 
   app.delete('/api/documents/:id', { preHandler: requireAdmin }, async (req, reply) => {
-    const id = z.coerce.number().int().positive().parse((req.params as any).id);
+    const id = z.coerce.number().int().positive().parse((req.params as { id: string }).id);
     return (await deleteDocument(db, id)) ? reply.status(204).send() : reply.status(404).send({ error: 'not_found' });
   });
 

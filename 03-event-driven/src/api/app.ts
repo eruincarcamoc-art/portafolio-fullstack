@@ -22,7 +22,7 @@ export async function buildApp({ system, adminToken, logger = false }: AppOption
       return reply.status(400).send({ error: 'validation_failed', details: err.issues.map((i) => ({ path: i.path.join('.'), message: i.message })) });
     }
     if (err instanceof IdempotencyConflict) return reply.status(422).send({ error: 'idempotency_key_reuse', message: err.message });
-    const status = (err as any).statusCode as number | undefined;
+    const status = (err as { statusCode?: number }).statusCode;
     if (status && status < 500) return reply.status(status).send({ error: 'bad_request', message: (err as Error).message });
     app.log.error(err);
     return reply.status(500).send({ error: 'internal' });
@@ -55,12 +55,12 @@ export async function buildApp({ system, adminToken, logger = false }: AppOption
   app.get('/api/orders', async () => ({ items: await listOrders(system.db) }));
 
   app.get('/api/orders/:id', async (req, reply) => {
-    const id = uuid.parse((req.params as any).id);
+    const id = uuid.parse((req.params as { id: string }).id);
     const order = await getOrder(system.db, id);
     return order ?? reply.status(404).send({ error: 'not_found' });
   });
 
-  app.get('/api/orders/:id/timeline', async (req) => ({ events: await timeline(system.db, uuid.parse((req.params as any).id)) }));
+  app.get('/api/orders/:id/timeline', async (req) => ({ events: await timeline(system.db, uuid.parse((req.params as { id: string }).id)) }));
 
   // ------------------------------------------------------------ operación (DLQ, colas, caos)
   app.get('/api/admin/queues', { preHandler: requireAdmin }, async () => ({ queues: await system.broker.stats(system.now()) }));
@@ -71,7 +71,7 @@ export async function buildApp({ system, adminToken, logger = false }: AppOption
   });
 
   app.post('/api/admin/dlq/:id/replay', { preHandler: requireAdmin }, async (req, reply) => {
-    const id = z.coerce.number().int().positive().parse((req.params as any).id);
+    const id = z.coerce.number().int().positive().parse((req.params as { id: string }).id);
     return (await system.broker.replay(id, system.now())) ? { replayed: 1 } : reply.status(404).send({ error: 'not_dead' });
   });
 
@@ -100,7 +100,7 @@ export async function buildApp({ system, adminToken, logger = false }: AppOption
   }));
 
   app.put('/api/admin/stock/:sku', { preHandler: requireAdmin }, async (req) => {
-    const sku = z.string().min(1).max(40).parse((req.params as any).sku);
+    const sku = z.string().min(1).max(40).parse((req.params as { sku: string }).sku);
     const { available } = z.object({ available: z.number().int().min(0).max(1_000_000) }).parse(req.body);
     await system.db.tx((q) =>
       q.query(`INSERT INTO stock(sku, available) VALUES ($1,$2) ON CONFLICT (sku) DO UPDATE SET available=$2`, [sku, available]),

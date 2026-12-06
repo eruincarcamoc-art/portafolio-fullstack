@@ -53,7 +53,7 @@ export function MembersPage() {
       {canManage && (
         <form className="card row" onSubmit={submit}>
           <input type="email" required placeholder="teammate@company.com" value={email} onChange={(e) => setEmail(e.target.value)} />
-          <select value={role} onChange={(e) => setRole(e.target.value as any)}>
+          <select value={role} onChange={(e) => setRole(e.target.value as typeof role)}>
             <option value="admin">Admin</option><option value="member">Member</option><option value="viewer">Viewer</option>
           </select>
           <button className="primary" disabled={invite.isPending}>Invite</button>

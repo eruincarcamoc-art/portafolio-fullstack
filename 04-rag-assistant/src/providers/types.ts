@@ -35,6 +35,7 @@ export class ProviderError extends Error {
     message: string,
     readonly status: number | null,
     readonly retryable: boolean,
+    public retryAfterMs = 0,
   ) {
     super(message);
   }

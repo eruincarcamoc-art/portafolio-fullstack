@@ -10,7 +10,7 @@ Plataforma SaaS B2B de referencia: **espacios de trabajo aislados**, **roles y p
 | **Frontend** | React 19 · Vite · TanStack Query · React Router |
 | **Datos** | PostgreSQL 16 con **Row-Level Security** (PGlite en dev/tests) |
 | **Pagos** | Stripe Checkout + Billing Portal + webhooks firmados (proveedor `fake` para desarrollo) |
-| **Calidad** | 29 tests de integración sobre Postgres real · CI · Docker multi-stage |
+| **Calidad** | 29 tests de integración sobre PostgreSQL embebido (PGlite = Postgres compilado a WASM, con RLS real; no se ejecutan aún contra un servidor Postgres 16 en CI) · CI · Docker multi-stage |
 
 ## Arranque rápido (sin Docker, sin base de datos, sin Stripe)
 

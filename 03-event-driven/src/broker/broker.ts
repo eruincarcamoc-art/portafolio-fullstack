@@ -120,7 +120,7 @@ export class Broker {
     policy: RetryPolicy = DEFAULT_RETRY,
     rng: () => number = Math.random,
   ): Promise<'retry' | 'dead' | 'lost'> {
-    const permanent = (err as any)?.permanent === true;
+    const permanent = (err as { permanent?: unknown } | null)?.permanent === true;
     const dead = permanent || d.attempts >= policy.maxAttempts;
     const nextAt = new Date(now.getTime() + backoffMs(d.attempts, policy, rng));
     const message = (err instanceof Error ? `${err.name}: ${err.message}` : String(err)).slice(0, 500);

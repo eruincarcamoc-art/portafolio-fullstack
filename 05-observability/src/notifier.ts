@@ -45,7 +45,7 @@ export class WebhookNotifier implements Notifier {
         if (res.status < 500 && res.status !== 429) break; // 4xx: el destino rechaza el mensaje, reintentar no ayuda
       } catch (e) {
         this.opts.log?.('webhook error', { error: String(e) });
-        if ((e as Error).name === 'UnsafeTargetError' || /blocked/.test(String((e as Error).message) + String((e as any).cause?.message))) break;
+        if ((e as Error).name === 'UnsafeTargetError' || /blocked/.test(String((e as Error).message) + String((e as { cause?: { message?: string } }).cause?.message))) break;
       }
       if (attempt < retries) await this.sleep((this.opts.baseMs ?? 500) * 2 ** attempt);
     }

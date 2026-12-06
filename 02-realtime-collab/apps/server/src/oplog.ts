@@ -55,8 +55,8 @@ export class FileOpLog implements OpLog {
     let raw: string;
     try {
       raw = await fs.readFile(this.file(id), 'utf8');
-    } catch (e: any) {
-      if (e.code === 'ENOENT') return { epoch: newEpoch(), ops: [] };
+    } catch (e: unknown) {
+      if ((e as NodeJS.ErrnoException).code === 'ENOENT') return { epoch: newEpoch(), ops: [] };
       throw e;
     }
     const lines = raw.split('\n').filter(Boolean);

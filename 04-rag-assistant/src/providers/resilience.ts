@@ -29,7 +29,7 @@ export async function withRetry<T>(fn: (attempt: number) => Promise<T>, opts: Re
       const retryable = err instanceof ProviderError ? err.retryable : !(signal?.aborted);
       if (!retryable || attempt >= opts.retries || signal?.aborted) throw err;
       const exp = Math.min(opts.capMs, opts.baseMs * 2 ** attempt);
-      const retryAfter = err instanceof ProviderError && (err as any).retryAfterMs ? (err as any).retryAfterMs : 0;
+      const retryAfter = err instanceof ProviderError ? err.retryAfterMs : 0;
       await wait(Math.max(retryAfter, Math.round(exp / 2 + (rng() * exp) / 2)), signal);
     }
   }

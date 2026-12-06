@@ -64,7 +64,7 @@ export async function buildApp(opts: BuildOptions): Promise<FastifyInstance> {
     if (err instanceof ZodError) {
       return reply.status(400).send({ error: { code: 'bad_request', message: 'Validation failed', details: err.issues } });
     }
-    const status = (err as any).statusCode as number | undefined;
+    const status = (err as { statusCode?: number }).statusCode;
     if (status && status < 500) {
       return reply.status(status).send({ error: { code: 'bad_request', message: (err as Error).message } });
     }

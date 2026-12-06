@@ -67,7 +67,7 @@ export class AnthropicLlm implements Llm {
             const retryable = res.status === 429 || res.status >= 500;
             const err = new ProviderError(`Anthropic API ${res.status}: ${body.slice(0, 300)}`, res.status, retryable);
             const ra = Number(res.headers.get('retry-after'));
-            if (ra > 0) (err as any).retryAfterMs = ra * 1000;
+            if (ra > 0) err.retryAfterMs = ra * 1000;
             throw err;
           }
           return res;

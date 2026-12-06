@@ -31,7 +31,7 @@ export async function buildApi(rt: Runtime, opts: { logger?: boolean } = {}): Pr
     }
     if (err instanceof Overloaded) return reply.status(429).header('Retry-After', String(err.retryAfterSec)).send({ error: 'overloaded', message: err.message });
     if (err instanceof QueryError || err instanceof ValidationError || err instanceof UnsafeTargetError) return reply.status(400).send({ error: 'bad_request', message: err.message });
-    const status = (err as any).statusCode as number | undefined;
+    const status = (err as { statusCode?: number }).statusCode;
     if (status && status < 500) return reply.status(status).send({ error: 'bad_request', message: (err as Error).message });
     app.log.error(err);
     return reply.status(500).send({ error: 'internal' });
@@ -89,16 +89,16 @@ export async function buildApi(rt: Runtime, opts: { logger?: boolean } = {}): Pr
     if (typeof body.webhook === 'string') assertSafeUrlShape(body.webhook, cfg.ALLOW_PRIVATE_TARGETS);
     return reply.status(201).send(rt.alerts.addRule(body));
   });
-  app.delete('/v1/rules/:id', guard, async (req, reply) => (rt.alerts.deleteRule((req.params as any).id) ? reply.status(204).send() : reply.status(404).send({ error: 'not_found' })));
+  app.delete('/v1/rules/:id', guard, async (req, reply) => (rt.alerts.deleteRule((req.params as { id: string }).id) ? reply.status(204).send() : reply.status(404).send({ error: 'not_found' })));
   app.get('/v1/alerts', guard, async () => ({ alerts: rt.alerts.active() }));
-  app.get('/v1/alerts/events', guard, async (req) => ({ events: rt.alerts.events(Math.min(500, Number((req.query as any).limit) || 100)).filter((e) => e.to !== 'pending') }));
+  app.get('/v1/alerts/events', guard, async (req) => ({ events: rt.alerts.events(Math.min(500, Number((req.query as { limit?: string }).limit) || 100)).filter((e) => e.to !== 'pending') }));
 
   // ------------------------------------------------------------------ monitores de uptime
   app.get('/v1/monitors', guard, async () => ({ monitors: rt.monitors.list() }));
   app.post('/v1/monitors', guard, async (req, reply) => reply.status(201).send(rt.monitors.add(req.body)));
-  app.delete('/v1/monitors/:id', guard, async (req, reply) => (rt.monitors.remove((req.params as any).id) ? reply.status(204).send() : reply.status(404).send({ error: 'not_found' })));
+  app.delete('/v1/monitors/:id', guard, async (req, reply) => (rt.monitors.remove((req.params as { id: string }).id) ? reply.status(204).send() : reply.status(404).send({ error: 'not_found' })));
   app.post('/v1/monitors/:id/check', guard, async (req, reply) => {
-    const m = rt.monitors.list().find((x) => x.id === (req.params as any).id);
+    const m = rt.monitors.list().find((x) => x.id === (req.params as { id: string }).id);
     return m ? rt.monitors.runCheck(m) : reply.status(404).send({ error: 'not_found' });
   });
 

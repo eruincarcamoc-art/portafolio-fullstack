@@ -88,7 +88,7 @@ export function createSafeFetch(allowPrivate: boolean): SafeFetch {
       });
     } catch (e) {
       // undici envuelve los fallos de conexión en un genérico "fetch failed": exponemos la causa real si fue el bloqueo.
-      if ((e as any)?.cause instanceof UnsafeTargetError) throw (e as any).cause;
+      if ((e as { cause?: unknown })?.cause instanceof UnsafeTargetError) throw (e as { cause: unknown }).cause;
       throw e;
     }
     return { status: res.status, ok: res.status >= 200 && res.status < 400, text: () => res.text() };

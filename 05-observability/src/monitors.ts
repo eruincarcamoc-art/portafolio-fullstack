@@ -78,7 +78,7 @@ export class MonitorRunner {
       const ok = m.expectStatus ? res.status === m.expectStatus : res.status >= 200 && res.status < 400;
       result = { ok, status: res.status, latencyMs: Math.round(performance.now() - started), error: ok ? null : `unexpected status ${res.status}`, at: this.now() };
     } catch (e) {
-      const msg = (e as Error).name === 'TimeoutError' ? 'timeout' : String((e as any)?.cause?.message ?? (e as Error).message);
+      const msg = (e as Error).name === 'TimeoutError' ? 'timeout' : String((e as { cause?: { message?: string } })?.cause?.message ?? (e as Error).message);
       result = { ok: false, status: null, latencyMs: Math.round(performance.now() - started), error: msg.slice(0, 200), at: this.now() };
     }
     this.last.set(m.id, result);

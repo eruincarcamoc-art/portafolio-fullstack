@@ -1,0 +1,26 @@
+name: CodeQL
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 5 * * 1'
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+          # El proyecto 07 es contenido educativo con runtimes de terceros incluidos.
+          config: |
+            paths-ignore:
+              - 07-aprende-codigo
+      - uses: github/codeql-action/analyze@v3

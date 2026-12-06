@@ -16,7 +16,7 @@ export function createPgDb(connectionString: string, max = 10): Db {
   return {
     async tx(fn) {
       const client = await pool.connect();
-      const q: Queryable = { query: async (sql, params) => (await client.query(sql, params as any[])).rows };
+      const q: Queryable = { query: async (sql, params) => (await client.query(sql, params as unknown[])).rows };
       try {
         await client.query('BEGIN');
         const out = await fn(q);

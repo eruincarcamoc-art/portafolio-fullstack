@@ -90,13 +90,15 @@ export async function startServer(port: number, opts: ServerOptions): Promise<Ru
     wss.handleUpgrade(req, socket, head, (ws) => void onConnection(ws, boardId));
   });
 
+  // Estado de ping/pong por conexión, sin mutar el objeto WebSocket.
+  const liveness = new WeakMap<WebSocket, { isAlive: () => boolean; reset: () => void }>();
+
   async function onConnection(ws: WebSocket, boardId: string) {
     const conn: Conn = { ws, peer: null, tokens: rate.burst, lastRefill: Date.now() };
     let room: Room | null = null;
     let alive = true;
     ws.on('pong', () => (alive = true));
-    (ws as any).__alive = () => alive;
-    (ws as any).__reset = () => (alive = false);
+    liveness.set(ws, { isAlive: () => alive, reset: () => (alive = false) });
 
     // Los mensajes que lleguen mientras se abre la sala se procesan en orden.
     let chain: Promise<void> = Promise.resolve();
@@ -124,7 +126,7 @@ export async function startServer(port: number, opts: ServerOptions): Promise<Ru
       const parsed = clientMessage.safeParse(json);
       if (!parsed.success) {
         // Un lote de ops inválido no tumba la conexión: se rechaza y el cliente lo descarta.
-        if ((json as any)?.t === 'ops' && room) {
+        if ((json as { t?: unknown } | null)?.t === 'ops' && room) {
           ws.send(JSON.stringify({ t: 'error', code: 'rejected', message: 'Invalid operations' }));
           return;
         }
@@ -150,11 +152,11 @@ export async function startServer(port: number, opts: ServerOptions): Promise<Ru
   // Heartbeat: detecta conexiones muertas (ping/pong de protocolo) y mantiene vivos los proxies (mensaje `hb`).
   const hb = setInterval(() => {
     for (const ws of wss.clients) {
-      if (!(ws as any).__alive?.()) {
+      if (!liveness.get(ws)?.isAlive()) {
         ws.terminate();
         continue;
       }
-      (ws as any).__reset?.();
+      liveness.get(ws)?.reset();
       ws.ping();
     }
     for (const room of rooms.values()) room.heartbeat();
